@@ -1,3 +1,8 @@
+<img width="1920" height="857" alt="Ekran Görüntüsü (823)" src="https://github.com/user-attachments/assets/0c84f544-d4a7-493f-a2ba-04656d68d3fc" />
+<img width="1920" height="855" alt="Ekran Görüntüsü (821)" src="https://github.com/user-attachments/assets/94348173-2d87-4cbe-9502-2f03811db016" />
+<img width="1920" height="859" alt="Ekran Görüntüsü (822)" src="https://github.com/user-attachments/assets/dcffded0-d54d-4eba-a5bc-b87ba9ded10b" />
+
+
 # CV Tailorer AI
 
 An AI career advisor, ATS analyzer, and résumé optimization platform —
